@@ -55,7 +55,7 @@
                 <h1><span>MEV: A Multi-Event Video Dataset</span> <span>for Long-Take Generation</span></h1>
                 <div class="hero-authors" aria-label="Authors">
                   <span>Peiyuan Zhu<sup>1</sup></span>
-                  <span>Shaoan Xie<sup>2</sup></span>
+                  <span>Shaoan Xie<sup>2,1</sup></span>
                   <span>Yifan Shen<sup>1</sup></span>
                   <span>Wen Tian<sup>2</sup></span>
                   <span>Zijian Li<sup>1,2</sup></span>
@@ -143,12 +143,12 @@
 
             <figure class="overview-main-figure reveal">
               <picture>
-                <source data-theme-source="night" media="(max-width: 0px)" srcset="./assets/generated/overview-night.png" />
+                <source data-theme-source="night" media="(max-width: 0px)" srcset="./assets/generated/overview-night.png?v=arxiv-v1" />
                 <img
-                  src="./fig/mev-opa100-web.png"
+                  src="./fig/mev-opa100-web.png?v=arxiv-v1"
                   alt="MEV overview figure showing event-level captions and global video annotations"
-                  width="9877"
-                  height="4467"
+                  width="3200"
+                  height="1453"
                 />
               </picture>
             </figure>
@@ -305,7 +305,7 @@
             <div class="analysis-grid">
               <figure class="wide-figure reveal">
                 <img
-                  src="./assets/generated/stats2-web.jpg"
+                  src="./assets/generated/stats2-web.jpg?v=arxiv-v1"
                   alt="Statistical analysis figure for the MEV dataset"
                 />
                 <figcaption>
@@ -323,7 +323,7 @@
                   <li>Non-static camera motion is profiled explicitly rather than hidden in captions.</li>
                   <li>Short, middle, and long captions show clear length separation.</li>
                   <li>Appearance and disappearance attributes expose event-local transition-heavy subsets.</li>
-                  <li>Word distributions confirm that captions are action-centered rather than purely scenic.</li>
+                  <li>The word cloud shows common caption terms such as “woman,” “camera,” and “man.”</li>
                 </ul>
               </article>
             </div>
@@ -376,7 +376,7 @@
                         <td>LongLive</td>
                         <td>0.47</td>
                         <td>0.39</td>
-                        <td>0.48</td>
+                        <td>0.46</td>
                         <td>0.58</td>
                       </tr>
                       <tr>
@@ -450,7 +450,7 @@
                       <tr class="row-highlight">
                         <td>MEV-Wan</td>
                         <td>0.960</td>
-                        <td>0.952</td>
+                        <td>0.959</td>
                         <td>0.990</td>
                         <td>0.991</td>
                         <td>0.590</td>
